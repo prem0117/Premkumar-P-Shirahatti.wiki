@@ -2,16 +2,18 @@
 TEAM 13
 * 1.Premkumar P S 
   Bagalkot
-  Playing kho-kho /storage/emulated/0/dcim/Restored/IMG_20211008_143751.jpg
+  Playing kho-kho https://photos.app.goo.gl/wsJhWHErPmH2wgkz7
+
 * 2.Lohit C 
   Koppal
-  Badminton /storage/emulated/0/Android/media/com.whatsapp/WhatsApp/Media/WhatsApp Images/IMG-20211227-WA0003.jpg
+  Badminton
+https://photos.app.goo.gl/QbbynaxTDs62Yh846
 * 3.Shantveerayya R 
   Jamkandi
-  Playing Cricket /storage/emulated/0/Android/media/com.whatsapp/WhatsApp/Media/WhatsApp Images/IMG-20211227-WA0000.jpg
+  Playing Cricket https://photos.app.goo.gl/xAhZWVYz91dE1vub8
 * 4.Shrihari G H 
   Koppal 
-  Playing Chess /storage/emulated/0/Android/media/com.whatsapp/WhatsApp/Media/WhatsApp Images/IMG-20211227-WA0000.jpg
+  Playing Chess https://photos.app.goo.gl/ke1ipTPHvEjLbvdY7
 
 |Sl.No|Names |Address|Hobbies|
 |-----|------|-------|-------|
